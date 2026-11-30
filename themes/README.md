@@ -1,6 +1,6 @@
 # Theme catalog
 
-345 themes. Hand-made: [flexoki](flexoki/). The rest are generated from [omarchy](https://omarchy.org) palettes — most sourced from the [omarchytheme.com](https://omarchytheme.com) registry — via [`tools/omarchy-to-hudu`](../tools/omarchy-to-hudu/). Each theme's README documents its palette and provenance.
+349 themes. Hand-made: [flexoki](flexoki/). The rest are generated from [omarchy](https://omarchy.org) palettes — most sourced from the [omarchytheme.com](https://omarchytheme.com) registry — via [`tools/omarchy-to-hudu`](../tools/omarchy-to-hudu/). Each theme's README documents its palette and provenance.
 
 | Theme | Modes | Source |
 |-------|-------|--------|
@@ -75,6 +75,7 @@
 | [cobalt2](cobalt2/) | Dark (+ synthesized light) | [`theme.css`](cobalt2/theme.css) |
 | [colored-darkness](colored-darkness/) | Dark (+ synthesized light) | [`theme.css`](colored-darkness/theme.css) |
 | [coppernight](coppernight/) | Dark (+ synthesized light) | [`theme.css`](coppernight/theme.css) |
+| [cosmic-cat](cosmic-cat/) | Light + dark | [`theme.css`](cosmic-cat/theme.css) |
 | [counter-strike](counter-strike/) | Dark (+ synthesized light) | [`theme.css`](counter-strike/theme.css) |
 | [covenant](covenant/) | Dark (+ synthesized light) | [`theme.css`](covenant/theme.css) |
 | [cpunk](cpunk/) | Dark (+ synthesized light) | [`theme.css`](cpunk/theme.css) |
@@ -113,6 +114,7 @@
 | [elysian](elysian/) | Dark (+ synthesized light) | [`theme.css`](elysian/theme.css) |
 | [ember-drive](ember-drive/) | Dark (+ synthesized light) | [`theme.css`](ember-drive/theme.css) |
 | [ember-n-ash](ember-n-ash/) | Dark (+ synthesized light) | [`theme.css`](ember-n-ash/theme.css) |
+| [ember-night](ember-night/) | Dark (+ synthesized light) | [`theme.css`](ember-night/theme.css) |
 | [emberveil](emberveil/) | Dark (+ synthesized light) | [`theme.css`](emberveil/theme.css) |
 | [enter-the-matrix](enter-the-matrix/) | Dark (+ synthesized light) | [`theme.css`](enter-the-matrix/theme.css) |
 | [ethereal](ethereal/) | Dark (+ synthesized light) | [`theme.css`](ethereal/theme.css) |
@@ -217,6 +219,7 @@
 | [miasma-oldjobobo](miasma-oldjobobo/) | Dark (+ synthesized light) | [`theme.css`](miasma-oldjobobo/theme.css) |
 | [midnight](midnight/) | Dark (+ synthesized light) | [`theme.css`](midnight/theme.css) |
 | [miles-morales](miles-morales/) | Dark (+ synthesized light) | [`theme.css`](miles-morales/theme.css) |
+| [modern-dragon](modern-dragon/) | Dark (+ synthesized light) | [`theme.css`](modern-dragon/theme.css) |
 | [monochrome](monochrome/) | Dark (+ synthesized light) | [`theme.css`](monochrome/theme.css) |
 | [monokai](monokai/) | Dark (+ synthesized light) | [`theme.css`](monokai/theme.css) |
 | [monokai-dark](monokai-dark/) | Dark (+ synthesized light) | [`theme.css`](monokai-dark/theme.css) |
@@ -229,6 +232,7 @@
 | [nature-dark](nature-dark/) | Dark (+ synthesized light) | [`theme.css`](nature-dark/theme.css) |
 | [nebulite](nebulite/) | Dark (+ synthesized light) | [`theme.css`](nebulite/theme.css) |
 | [neo-sploosh](neo-sploosh/) | Dark (+ synthesized light) | [`theme.css`](neo-sploosh/theme.css) |
+| [neon-crossing](neon-crossing/) | Dark (+ synthesized light) | [`theme.css`](neon-crossing/theme.css) |
 | [neon-district](neon-district/) | Dark (+ synthesized light) | [`theme.css`](neon-district/theme.css) |
 | [neonstreet](neonstreet/) | Dark (+ synthesized light) | [`theme.css`](neonstreet/theme.css) |
 | [neovoid](neovoid/) | Dark (+ synthesized light) | [`theme.css`](neovoid/theme.css) |
