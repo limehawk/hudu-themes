@@ -1,6 +1,6 @@
 # Theme catalog
 
-621 themes. Hand-made: [flexoki](flexoki/). The rest are generated from [omarchy](https://omarchy.org) palettes — most sourced from the [omarchytheme.com](https://omarchytheme.com) registry — via [`tools/omarchy-to-hudu`](../tools/omarchy-to-hudu/). Each theme's README documents its palette and provenance.
+629 themes. Hand-made: [flexoki](flexoki/). The rest are generated from [omarchy](https://omarchy.org) palettes — most sourced from the [omarchytheme.com](https://omarchytheme.com) registry — via [`tools/omarchy-to-hudu`](../tools/omarchy-to-hudu/). Each theme's README documents its palette and provenance.
 
 | Theme | Modes | Source |
 |-------|-------|--------|
@@ -77,6 +77,7 @@
 | [berserk-1997](berserk-1997/) | Dark (+ synthesized light) | [`theme.css`](berserk-1997/theme.css) |
 | [beta](beta/) | Dark (+ synthesized light) | [`theme.css`](beta/theme.css) |
 | [biscuit-de-mar-dark](biscuit-de-mar-dark/) | Dark (+ synthesized light) | [`theme.css`](biscuit-de-mar-dark/theme.css) |
+| [bismuth](bismuth/) | Dark (+ synthesized light) | [`theme.css`](bismuth/theme.css) |
 | [black-arch](black-arch/) | Dark (+ synthesized light) | [`theme.css`](black-arch/theme.css) |
 | [black-hole](black-hole/) | Dark (+ synthesized light) | [`theme.css`](black-hole/theme.css) |
 | [black-mesa](black-mesa/) | Dark (+ synthesized light) | [`theme.css`](black-mesa/theme.css) |
@@ -160,6 +161,7 @@
 | [dedsec](dedsec/) | Dark (+ synthesized light) | [`theme.css`](dedsec/theme.css) |
 | [deep-field](deep-field/) | Dark (+ synthesized light) | [`theme.css`](deep-field/theme.css) |
 | [deep-midnight](deep-midnight/) | Dark (+ synthesized light) | [`theme.css`](deep-midnight/theme.css) |
+| [deep-space](deep-space/) | Dark (+ synthesized light) | [`theme.css`](deep-space/theme.css) |
 | [delete](delete/) | Dark (+ synthesized light) | [`theme.css`](delete/theme.css) |
 | [delorean](delorean/) | Dark (+ synthesized light) | [`theme.css`](delorean/theme.css) |
 | [demon](demon/) | Dark (+ synthesized light) | [`theme.css`](demon/theme.css) |
@@ -186,6 +188,7 @@
 | [elysian](elysian/) | Dark (+ synthesized light) | [`theme.css`](elysian/theme.css) |
 | [ember](ember/) | Dark (+ synthesized light) | [`theme.css`](ember/theme.css) |
 | [ember-drive](ember-drive/) | Dark (+ synthesized light) | [`theme.css`](ember-drive/theme.css) |
+| [ember-hollow](ember-hollow/) | Dark (+ synthesized light) | [`theme.css`](ember-hollow/theme.css) |
 | [ember-n-ash](ember-n-ash/) | Dark (+ synthesized light) | [`theme.css`](ember-n-ash/theme.css) |
 | [ember-night](ember-night/) | Dark (+ synthesized light) | [`theme.css`](ember-night/theme.css) |
 | [emberveil](emberveil/) | Dark (+ synthesized light) | [`theme.css`](emberveil/theme.css) |
@@ -200,6 +203,7 @@
 | [everblush](everblush/) | Dark (+ synthesized light) | [`theme.css`](everblush/theme.css) |
 | [everforest](everforest/) | Dark (+ synthesized light) | [`theme.css`](everforest/theme.css) |
 | [evergarden](evergarden/) | Dark (+ synthesized light) | [`theme.css`](evergarden/theme.css) |
+| [f800gs-2014-omarchy-wallpaper](f800gs-2014-omarchy-wallpaper/) | Dark (+ synthesized light) | [`theme.css`](f800gs-2014-omarchy-wallpaper/theme.css) |
 | [fallen-angel](fallen-angel/) | Dark (+ synthesized light) | [`theme.css`](fallen-angel/theme.css) |
 | [farbenlehre](farbenlehre/) | Dark (+ synthesized light) | [`theme.css`](farbenlehre/theme.css) |
 | [farline](farline/) | Dark (+ synthesized light) | [`theme.css`](farline/theme.css) |
@@ -264,6 +268,7 @@
 | [hakkar-green-better-contrast](hakkar-green-better-contrast/) | Dark (+ synthesized light) | [`theme.css`](hakkar-green-better-contrast/theme.css) |
 | [haldo-phosphor](haldo-phosphor/) | Dark (+ synthesized light) | [`theme.css`](haldo-phosphor/theme.css) |
 | [half-life-caged](half-life-caged/) | Dark (+ synthesized light) | [`theme.css`](half-life-caged/theme.css) |
+| [halo](halo/) | Dark (+ synthesized light) | [`theme.css`](halo/theme.css) |
 | [harbordark](harbordark/) | Dark (+ synthesized light) | [`theme.css`](harbordark/theme.css) |
 | [hardlight](hardlight/) | Dark (+ synthesized light) | [`theme.css`](hardlight/theme.css) |
 | [helios](helios/) | Dark (+ synthesized light) | [`theme.css`](helios/theme.css) |
@@ -463,6 +468,7 @@
 | [quattrocento](quattrocento/) | Light + dark | [`theme.css`](quattrocento/theme.css) |
 | [quiet-galaxy](quiet-galaxy/) | Dark (+ synthesized light) | [`theme.css`](quiet-galaxy/theme.css) |
 | [railroad-visions-omarchy](railroad-visions-omarchy/) | Dark (+ synthesized light) | [`theme.css`](railroad-visions-omarchy/theme.css) |
+| [rainshift](rainshift/) | Dark (+ synthesized light) | [`theme.css`](rainshift/theme.css) |
 | [rainynight](rainynight/) | Dark (+ synthesized light) | [`theme.css`](rainynight/theme.css) |
 | [ready-player-one](ready-player-one/) | Dark (+ synthesized light) | [`theme.css`](ready-player-one/theme.css) |
 | [red-monarch](red-monarch/) | Dark (+ synthesized light) | [`theme.css`](red-monarch/theme.css) |
@@ -516,6 +522,7 @@
 | [singularity](singularity/) | Dark (+ synthesized light) | [`theme.css`](singularity/theme.css) |
 | [skyrim](skyrim/) | Dark (+ synthesized light) | [`theme.css`](skyrim/theme.css) |
 | [slate-dark](slate-dark/) | Dark (+ synthesized light) | [`theme.css`](slate-dark/theme.css) |
+| [slatefog](slatefog/) | Dark (+ synthesized light) | [`theme.css`](slatefog/theme.css) |
 | [snow-black](snow-black/) | Dark (+ synthesized light) | [`theme.css`](snow-black/theme.css) |
 | [socrates](socrates/) | Dark (+ synthesized light) | [`theme.css`](socrates/theme.css) |
 | [softteal](softteal/) | Dark (+ synthesized light) | [`theme.css`](softteal/theme.css) |
@@ -587,6 +594,7 @@
 | [umbrae](umbrae/) | Dark (+ synthesized light) | [`theme.css`](umbrae/theme.css) |
 | [unit-eva-001](unit-eva-001/) | Dark (+ synthesized light) | [`theme.css`](unit-eva-001/theme.css) |
 | [untitled](untitled/) | Dark (+ synthesized light) | [`theme.css`](untitled/theme.css) |
+| [urushi](urushi/) | Dark (+ synthesized light) | [`theme.css`](urushi/theme.css) |
 | [usa](usa/) | Dark (+ synthesized light) | [`theme.css`](usa/theme.css) |
 | [vague](vague/) | Dark (+ synthesized light) | [`theme.css`](vague/theme.css) |
 | [van-gogh](van-gogh/) | Dark (+ synthesized light) | [`theme.css`](van-gogh/theme.css) |
