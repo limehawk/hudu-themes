@@ -1,6 +1,6 @@
 # Theme catalog
 
-629 themes. Hand-made: [flexoki](flexoki/). The rest are generated from [omarchy](https://omarchy.org) palettes — most sourced from the [omarchytheme.com](https://omarchytheme.com) registry — via [`tools/omarchy-to-hudu`](../tools/omarchy-to-hudu/). Each theme's README documents its palette and provenance.
+630 themes. Hand-made: [flexoki](flexoki/). The rest are generated from [omarchy](https://omarchy.org) palettes — most sourced from the [omarchytheme.com](https://omarchytheme.com) registry — via [`tools/omarchy-to-hudu`](../tools/omarchy-to-hudu/). Each theme's README documents its palette and provenance.
 
 | Theme | Modes | Source |
 |-------|-------|--------|
@@ -458,6 +458,7 @@
 | [pmndrs](pmndrs/) | Dark (+ synthesized light) | [`theme.css`](pmndrs/theme.css) |
 | [pokemon](pokemon/) | Dark (+ synthesized light) | [`theme.css`](pokemon/theme.css) |
 | [pomarchy-escuro](pomarchy-escuro/) | Dark (+ synthesized light) | [`theme.css`](pomarchy-escuro/theme.css) |
+| [portal](portal/) | Dark (+ synthesized light) | [`theme.css`](portal/theme.css) |
 | [pripyat](pripyat/) | Dark (+ synthesized light) | [`theme.css`](pripyat/theme.css) |
 | [pulsar](pulsar/) | Dark (+ synthesized light) | [`theme.css`](pulsar/theme.css) |
 | [purple-moon](purple-moon/) | Dark (+ synthesized light) | [`theme.css`](purple-moon/theme.css) |
